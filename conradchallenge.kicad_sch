@@ -1958,7 +1958,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x02_Pin"
+		(property "Value" "Battery Output"
 			(at 94.615 121.92 0)
 			(effects
 				(font

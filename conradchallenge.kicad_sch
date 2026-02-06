@@ -1304,6 +1304,28 @@
 			)
 		)
 	)
+	(global_label "~"
+		(shape input)
+		(at 177.8 127 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3b7ed22c-2953-4330-bbb6-11d85f26111c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 181.0392 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "CS"
 		(shape input)
 		(at 111.76 95.25 180)
@@ -1366,6 +1388,28 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "CAPTURE"
+		(shape input)
+		(at 177.8 124.46 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "52affaf7-2e62-450b-a4fe-fae3b2887922")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 189.1309 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 				(hide yes)
 			)
 		)
@@ -1520,6 +1564,28 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "CAPTURE"
+		(shape input)
+		(at 111.76 110.49 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cbebec8e-3766-430c-95fb-ea0086096686")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 100.4291 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 				(hide yes)
 			)
 		)
@@ -2003,6 +2069,74 @@
 			(project ""
 				(path "/c552f5bb-6606-4573-b3d5-0cb2da257ca1"
 					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 172.72 124.46 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e0854524-ab88-484e-9689-fd662d050776")
+		(property "Reference" "J3"
+			(at 173.355 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Push Button"
+			(at 173.355 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_EH_S2B-EH_1x02_P2.50mm_Horizontal"
+			(at 172.72 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 172.72 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 172.72 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0c4dcd47-3923-4d79-a231-770d07731db3")
+		)
+		(pin "2"
+			(uuid "14688dcd-b608-4564-affa-9ee997c58002")
+		)
+		(instances
+			(project "conradchallenge"
+				(path "/c552f5bb-6606-4573-b3d5-0cb2da257ca1"
+					(reference "J3")
 					(unit 1)
 				)
 			)

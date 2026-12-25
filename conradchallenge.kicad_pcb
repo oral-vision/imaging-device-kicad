@@ -1773,7 +1773,7 @@
 	(footprint "logos:oral-vision-logo-quarter"
 		(layer "F.Cu")
 		(uuid "8c675787-1ab9-4b44-808e-7e06246484e5")
-		(at 124.2 97.7)
+		(at 123.35 99.15)
 		(property "Reference" "G***"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -3428,7 +3428,7 @@
 		)
 	)
 	(gr_text "OralVision\nV1"
-		(at 129 99.4 0)
+		(at 128.15 100.85 0)
 		(layer "F.SilkS")
 		(uuid "b5db8ad2-4cf7-40ae-8287-a82ba5a7bec9")
 		(effects
@@ -3466,7 +3466,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "92.4"
+		(gr_text "3.6378"
 			(at 127.7385 58.825 0)
 			(layer "F.SilkS")
 			(uuid "447e429e-492e-4dbf-8903-8919b0b72a96")
@@ -3504,7 +3504,7 @@
 			(extension_offset 0.5)
 			(keep_text_aligned yes)
 		)
-		(gr_text "37.48"
+		(gr_text "1.4756"
 			(at 181.275 89.56 90)
 			(layer "F.SilkS")
 			(uuid "57e2e191-d40f-4a93-90ab-5cdc947e6e11")

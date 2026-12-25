@@ -2315,7 +2315,6 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "72fbee84-2e83-481e-86a0-67bb2e74f2db")
 		(property "Reference" "#0103"
 			(at 180.34 102.87 0)
@@ -2327,7 +2326,7 @@
 			)
 		)
 		(property "Value" "~"
-			(at 181.61 102.8699 90)
+			(at 183.388 102.87 90)
 			(effects
 				(font
 					(size 1.27 1.0795)
